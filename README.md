@@ -3,7 +3,6 @@
 ## Overview
 End-to-end Big Data pipeline built in **PySpark (Spark MLlib)** for processing 42M+ e-commerce records. The project focuses on handling extreme class imbalance (~98% non-purchases vs. 2% purchases) via stratified sampling and custom cost-sensitive weights, benchmarking supervised (Random Forest) and unsupervised (K-Means) architectures under distributed cluster constraints.
 
----
 
 ## Key Features & Achievements
 * **Engineered distributed ETL pipelines** processing 42.4M raw interaction logs via PySpark SQL, constructing unique multi-feature partition keys for balanced data ingestion.
@@ -11,7 +10,6 @@ End-to-end Big Data pipeline built in **PySpark (Spark MLlib)** for processing 4
 * **Implemented supervised classification pipelines** using StringIndexer, OneHotEncoder, VectorAssembler, and CrossValidator (3-Fold) for Random Forest hyperparameter tuning.
 * **Evaluated cluster geometry metrics** on high-dimensional sparse data using PySpark's ClusteringEvaluator (Silhouette Score) and StandardScaler feature normalizers.
 
----
 
 ## Technical Stack
 * **Engine & Distributed Compute:** PySpark v4.0 (Spark Session, Spark MLlib, PySpark SQL)
@@ -20,7 +18,6 @@ End-to-end Big Data pipeline built in **PySpark (Spark MLlib)** for processing 4
 * **Evaluation & Diagnostics:** MulticlassClassificationEvaluator, BinaryClassificationEvaluator, ClusteringEvaluator, Confusion Matrix Analysis
 * **Environment:** Google Colab / PySpark Distributed Environment
 
----
 
 ## Dataset & Processing Pipeline
 1. **Raw Ingestion:** 42,448,764 records from 2019-Oct e-commerce clickstream events.
@@ -28,7 +25,6 @@ End-to-end Big Data pipeline built in **PySpark (Spark MLlib)** for processing 4
 3. **Stratified Sampling:** Extracted a 2% proportional sample ($725,958$ records) using custom `partition_key` combinations.
 4. **Train/Test Splitting:** 80% Training ($580,515$) / 20% Testing ($145,443$).
 
----
 
 ## Experimental Results & Diagnostics
 
